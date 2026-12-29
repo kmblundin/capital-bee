@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capital Bee</title>
+<meta name="description" content="A geography bee trainer for capitals, flags and satellite views.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 1l13 7.5v15L16 31 3 23.5v-15z' fill='%23ffc21a' stroke='%2310263b' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <button class="brand" id="brand" type="button"><span class="hexmark" aria-hidden="true"></span>Capital Bee</button>
+  <nav>
+    <button type="button" id="nav-hive">Hive</button>
+    <button type="button" id="nav-badges">Badges</button>
+    <button type="button" id="nav-voice" aria-pressed="false">Pronouncer off</button>
+    <button type="button" id="nav-sound" aria-pressed="true">Sound on</button>
+  </nav>
+</header>
+<main id="app" tabindex="-1"></main>
+<dialog id="card" aria-label="Study card"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/sat.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
